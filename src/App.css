@@ -1,0 +1,76 @@
+*{
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  text-decoration: none;
+  box-sizing: border-box;
+}
+.Box{
+  width: 100%;
+  margin: 0 auto;
+}
+.Box-container{
+  align-items: center;
+}
+.btn {
+  position: relative;
+  font-size: 1rem;
+  background: none;
+  border: 2px solid #646cff;
+  border-radius: 8px;
+  cursor: pointer;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  color: black;
+  padding: 5px;
+  margin-top: 10px;
+}
+
+.liquid {
+  background: linear-gradient(#646cff 0 0) no-repeat calc(200% - var(--p, 0%))
+    100% / 200% var(--p, 0.2em);
+  transition: 0.3s var(--t, 0s),
+    background-position 0.3s calc(0.3s - var(--t, 0s));
+}
+
+.liquid:hover {
+  --p: 100%;
+  --t: 0.3s;
+  color: #fff;
+}
+.input{
+  padding: 5px;
+}
+
+/* Todo ro'yxatining umumiy stili */
+ul {
+  margin-top: 20px;
+  max-width: 400px; /* Ro'yxat juda kengayib ketmasligi uchun */
+}
+
+/* Har bir li (qator) uchun elementlarni yonma-yon qilish */
+.todo-item {
+  display: flex;
+  justify-content: space-between; /* Matn chapda, tugma o'ngda turadi */
+  align-items: center; /* Ikkalasini bir xil balandlikda tekislaydi */
+  padding: 8px 12px;
+  margin-bottom: 8px;
+  background-color: #f4f4f4;
+  border-radius: 6px;
+}
+
+/* O'chirish tugmasining o'ziga xos stili */
+.btn-delete {
+  background-color: #ff4d4d;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background 0.2s ease;
+}
+
+.btn-delete:hover {
+  background-color: #e03333;
+}
