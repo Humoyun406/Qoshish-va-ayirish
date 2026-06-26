@@ -23,14 +23,14 @@ const App = () => {
     <div className='Box'>
       <div className="container">
         <div className="Box-container">
-              <h1 className='Box-title'>Todo Amallar</h1>
-          <input
-            className='input'
-            type="text"
-            value={todo}
-            onChange={(e) => setTodo(e.target.value)} 
-          />
-              <button className='btn liquid' onClick={addTask}>Qo'shish</button>
+               <h1 className='Box-title'>Todo Amallar</h1>
+                <input
+                  className='input'
+                  type="text"
+                  value={todo}
+                  onChange={(e) => setTodo(e.target.value)} 
+                />
+                  <button className='btn liquid' onClick={addTask}>Qo'shish</button>
 
            <ul>
               {tasks.map((el, index) => (
